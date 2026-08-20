@@ -1,0 +1,10 @@
+.vercel
+.env*
+
+# leftover scraping-tool browser cache (632MB junk)
+scripts/**/chrome-session/
+screenshots/
+node_modules/
+dist/
+# keep the documented Railway env template
+!.env.example

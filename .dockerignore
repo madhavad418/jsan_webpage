@@ -1,0 +1,21 @@
+.git
+.github
+.claude
+.vercel
+node_modules
+dist
+build.log
+npm-debug.log*
+.env
+.env.*
+scrape-output
+screenshots
+scripts/**/chrome-session
+Dockerfile
+.dockerignore
+RAILWAY.md
+# top-level source assets that are not part of the site build
+*.pptx
+*.png
+*.jpg
+*.jpeg
